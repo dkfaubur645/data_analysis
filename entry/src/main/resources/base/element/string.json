@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "光电实验助手"
+    },
+    {
+      "name": "microphone_reason",
+      "value": "将实验数据语音识别为文字，便于核对和录入"
+    },
+    {
+      "name": "camera_reason",
+      "value": "观察溶液颜色变化，保存待核对的时间和现场图片"
+    }
+  ]
+}
